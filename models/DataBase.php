@@ -11,7 +11,11 @@
 			//$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 			//return $pdo;
 		//}
+        //conexion 
+    
 	//conexion remota
+
+
     public static function connection(){
         $hostname = "cesar2006.mysql.database.azure.com";
         $port = "3306";
